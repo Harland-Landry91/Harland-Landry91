@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hey folks, I'm Harland-Landry91 💻
 
-<!--
-**Harland-Landry91/Harland-Landry91** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer engineering student · Dart
 
-Here are some ideas to get you started:
+Good evening, I'm a security researcher. Working mostly in C++. Speaks Romanian, Latvian & a bit of Norwegian. ⌨️
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Who am I:** Computer engineering student · Dart.
+
+**Off the clock:** I enjoy reading other people's dotfiles.
+
+**Spoken languages:** Speaks Spanish, Latvian & a bit of Polish
+
+**Beyond code:** Big on trail running. Always up for a good book recommendation.
+
+**What I'm up to:** Exploring CSS; Building a Rust rewrite of something; Learning Bash and R.
+
+**Daily drivers:** Go, Java, Swift, TypeScript, Go & Docker, Python & pandas
